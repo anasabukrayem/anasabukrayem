@@ -28,7 +28,7 @@ I am particularly interested in interfaces that give animators control over timi
 
 [Try the live demo →](https://anasabukrayem.github.io/motion-timing-lab/) · [Code & installation](https://github.com/AnasAbukrayem/motion-timing-lab) · [العربية](https://github.com/AnasAbukrayem/motion-timing-lab/blob/main/README.ar.md)
 
-*Experimental v0.1.0. Browser preview checked; 4,215 real-host assertions passed in After Effects 27.0.1x10. Docked-panel and render checks remain pending.*
+*Experimental v0.1.0. Browser preview checked; 4,215 real-host assertions passed in After Effects 27.0.1x10. Save/reload, Undo and rendered output checked; docking, resize and creation from the installed panel manually confirmed by the author. See the repository validation record for scope.*
 
 ## Research interests
 
