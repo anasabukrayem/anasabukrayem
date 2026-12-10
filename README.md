@@ -18,6 +18,18 @@ I work across visual communication, motion design, and visual storytelling. My r
 
 I am particularly interested in interfaces that give animators control over timing, gesture, and visual continuity when working with AI.
 
+## Featured project
+
+### [Motion Timing Lab](https://github.com/AnasAbukrayem/motion-timing-lab)
+
+**Same distance. Different intention.** A new independent tool for comparing six animation timing curves, with a self-contained After Effects JSX panel and an interactive browser preview.
+
+[![Motion Timing Lab — six timing curves](https://raw.githubusercontent.com/AnasAbukrayem/motion-timing-lab/main/assets/cover.svg)](https://github.com/AnasAbukrayem/motion-timing-lab)
+
+[Try the live demo →](https://anasabukrayem.github.io/motion-timing-lab/) · [Code & installation](https://github.com/AnasAbukrayem/motion-timing-lab) · [العربية](https://github.com/AnasAbukrayem/motion-timing-lab/blob/main/README.ar.md)
+
+*Experimental v0.1.0. Browser preview and shared math checked; After Effects host verification is pending.*
+
 ## Research interests
 
 | Area | Focus |
