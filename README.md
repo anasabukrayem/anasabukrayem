@@ -1,27 +1,59 @@
+<div align="center">
+
 # Anas Abukrayem
 
-**Visual design · Animation · Human–AI interaction**
+**Visual Designer · Animator · Creative Practitioner**
 
-I am a visual designer and animator interested in how creative tools can help artists express their intentions and retain control over their work. My practice spans visual communication, motion design, and visual storytelling.
+Exploring artist control, creative tools, and human–AI interaction.
 
-[Portfolio](https://www.anasabukrayem.com/) · [Published research](https://doi.org/10.21608/idj.2026.531702.1679) · [Vimeo](https://vimeo.com/anasabukrayem)
+[Portfolio](https://www.anasabukrayem.com/) &nbsp;·&nbsp; [Publication](https://doi.org/10.21608/idj.2026.531702.1679) &nbsp;·&nbsp; [Vimeo](https://vimeo.com/anasabukrayem) &nbsp;·&nbsp; [GitHub · AnasAbukrayem](https://github.com/AnasAbukrayem)
 
-## Research interests
-
-- **Artist control in AI-assisted animation:** timing, gesture, and visual continuity.
-- **Interfaces for creative intent:** combining text, timelines, and motion references.
-- **Human–AI collaboration:** connecting practical animation workflows with human–computer interaction (HCI).
-
-## Publication
-
-**From Keyframes to Prompts: The Evolution of Adobe After Effects in the Era of Visual Storytelling and Artificial Intelligence**  
-Anas Abukrayem · *International Design Journal* · 2026 · pp. 671–682.  
-[Read via DOI](https://doi.org/10.21608/idj.2026.531702.1679)
-
-## Creative practice
-
-My [portfolio](https://www.anasabukrayem.com/) presents my visual work. This GitHub profile complements that practice with a focus on creative tools and technical exploration.
+</div>
 
 ---
 
-**أنس أبوكريم** — مصمم بصري ومحرّك، مهتم بتطوير أدوات إبداعية تساعد الفنان على التعبير عن رؤيته والتحكم في الحركة عند العمل مع الذكاء الاصطناعي.
+## About
+
+I work across visual communication, motion design, and visual storytelling. My research interests grow from creative practice: how can digital tools help artists communicate their intentions and make deliberate decisions throughout the creative process?
+
+I am particularly interested in interfaces that give animators control over timing, gesture, and visual continuity when working with AI.
+
+## Research interests
+
+| Area | Focus |
+| :--- | :--- |
+| **Artist control** | Timing, gesture, and continuity in AI-assisted animation. |
+| **Creative interfaces** | Connecting text, timelines, and motion references to express creative intent. |
+| **Human–AI interaction** | Designing interactions that support artists’ decisions and iterative workflows. |
+
+## Published research
+
+### From Keyframes to Prompts
+**The Evolution of Adobe After Effects in the Era of Visual Storytelling and Artificial Intelligence**
+
+Anas Abukrayem · *International Design Journal* · 2026 · pp. 671–682
+
+[Read publication →](https://doi.org/10.21608/idj.2026.531702.1679)
+
+<details>
+<summary>Publication reference</summary>
+
+Anas Abukrayem. (2026). From Keyframes to Prompts: The Evolution of Adobe After Effects in the Era of Visual Storytelling and Artificial Intelligence. *International Design Journal*, pp. 671–682. https://doi.org/10.21608/idj.2026.531702.1679
+
+</details>
+
+## Creative practice
+
+**Visual communication** &nbsp;·&nbsp; **Motion design** &nbsp;·&nbsp; **Animation** &nbsp;·&nbsp; **Visual storytelling**
+
+Explore my visual work on my [portfolio](https://www.anasabukrayem.com/) and [Vimeo](https://vimeo.com/anasabukrayem).
+
+---
+
+<div dir="rtl">
+
+**أنس أبوكريم**
+
+مصمم بصري ومحرّك، مهتم بالعلاقة بين الممارسة الإبداعية والتفاعل بين الإنسان والذكاء الاصطناعي، وبالأدوات التي تساعد الفنان على التعبير عن رؤيته والتحكم في التوقيت والأداء والاستمرارية البصرية.
+
+</div>
