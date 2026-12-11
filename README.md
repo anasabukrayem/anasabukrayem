@@ -18,7 +18,15 @@ I work across visual communication, motion design, and visual storytelling. My r
 
 I am particularly interested in interfaces that give animators control over timing, gesture, and visual continuity when working with AI.
 
-## Featured project
+## Featured projects
+
+### [Motion Curve Studio](https://github.com/AnasAbukrayem/motion-curve-studio)
+
+**Timing is your signature.** An independent Bézier workbench with progress and velocity graphs, portable presets, and a native After Effects panel for applying curves to selected keyframes.
+
+[Open the workbench →](https://anasabukrayem.github.io/motion-curve-studio/) · [Code & installation](https://github.com/AnasAbukrayem/motion-curve-studio) · [العربية](https://github.com/AnasAbukrayem/motion-curve-studio/blob/main/README.ar.md)
+
+*Native AE 27.0.1x10 validation: 6,269 host assertions, 22 panel assertions, 38 persistence/render assertions and 35 Undo assertions. See the [validation record](https://github.com/AnasAbukrayem/motion-curve-studio/blob/main/VALIDATION.md) for scope and limits.*
 
 ### [Motion Timing Lab](https://github.com/AnasAbukrayem/motion-timing-lab)
 
